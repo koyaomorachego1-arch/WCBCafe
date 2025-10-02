@@ -161,7 +161,13 @@ iframe {
   margin-bottom: 1.5rem;
   line-height: 2;
 }
+.shisaku {
+  background-color: rgb(203, 221, 221);
+}
 
+.yakiniku {
+  background-color: rgb(203, 221, 221);
+}
 /* サイドバー */
 .side-menu {
   list-style: none;
