@@ -229,7 +229,6 @@ iframe {
   margin: 1rem 0 2rem;
 }
 
-/* ↓ 追加 ↓ ------------------------------- */
 /* SNS */
 .sns-item {
   margin-bottom: 2rem;
@@ -243,7 +242,6 @@ iframe {
 .sns-youtube iframe {
   height: 100%;
 }
-/* ↑ 追加 ↑ ------------------------------- */
 
 /* フッター
 ------------------------------- */
@@ -369,7 +367,6 @@ iframe {
   .location-map {
     width: 64%;
   }
-
   .email {
     margin-bottom: 4rem;
   }
@@ -382,6 +379,7 @@ iframe {
   .sns-item {
     flex: 1;
   }
+
   /* フッター */
   .page-footer {
     background-image: url(../images/footer-l.webp);
